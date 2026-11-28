@@ -1,0 +1,96 @@
+{
+  "baseline": [
+    [
+      0,
+      "start",
+      "view",
+      9
+    ],
+    [
+      1,
+      "acquire",
+      "sheet7",
+      5
+    ],
+    [
+      2,
+      "pause",
+      "view"
+    ],
+    [
+      2,
+      "call",
+      "temporary",
+      99
+    ],
+    [
+      3,
+      "drop",
+      "temporary"
+    ],
+    [
+      4,
+      "request",
+      "next",
+      9
+    ],
+    [
+      5,
+      "return",
+      "sheet7"
+    ],
+    [
+      6,
+      "resume",
+      "view"
+    ]
+  ],
+  "fragment": {
+    "free": [
+      [
+        0,
+        4
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        18,
+        6
+      ]
+    ],
+    "pins": [
+      [
+        4,
+        5
+      ],
+      [
+        14,
+        4
+      ]
+    ],
+    "request": 8
+  },
+  "capacity": {
+    "free": [
+      [
+        18,
+        6
+      ]
+    ],
+    "pins": [
+      [
+        4,
+        5
+      ]
+    ],
+    "request": 8,
+    "live": [
+      [
+        0,
+        18
+      ]
+    ]
+  }
+}

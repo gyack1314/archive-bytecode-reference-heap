@@ -1,0 +1,16 @@
+{
+  "arena_words": 24,
+  "records": {
+    "Note": 4,
+    "Sheet": 5
+  },
+  "safe_operations": [
+    "call",
+    "yield",
+    "new"
+  ],
+  "results": {
+    "same": "object identity",
+    "num_lookalike": 12
+  }
+}

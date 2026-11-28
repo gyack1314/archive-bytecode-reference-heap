@@ -1,0 +1,13 @@
+record Sheet(id: Int, notes: Ref)
+record Note(id: Int, next: Ref?)
+proc view(n) {
+  let note = new Note(n, null)
+  let visible = new Sheet(7, note)
+  let resolve = closure { return note }
+  put_shared(visible)
+  yield acquire(visible)
+  assert same(resolve(), visible.notes)
+  return resolve()
+}
+proc temporary() { let dead = new Note(99,null); return 5 }
+proc next() { temporary(); return new Sheet(8, new Note(10,null)) }

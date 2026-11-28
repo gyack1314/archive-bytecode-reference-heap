@@ -1,0 +1,27 @@
+{
+  "names": [
+    "main"
+  ],
+  "code": [
+    [
+      "PUSH_INT",
+      12
+    ],
+    [
+      "ALLOC",
+      "Note"
+    ],
+    [
+      "YIELD"
+    ],
+    [
+      "RET"
+    ]
+  ],
+  "declared_maps": {
+    "2": [
+      "stack:0"
+    ]
+  },
+  "entry_stack": []
+}
